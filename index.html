@@ -6,13 +6,13 @@
 
   <title>Savina Palihakkara | Portfolio</title>
 
-  <script src="javascript/theme.js"></script>
-  
   <link rel="stylesheet" href="css/common.css">
   <link rel="stylesheet" href="css/professional.css">
+  <script src="javascript/theme.js"></script>
   <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body class="professional-home-page">
+<body class="portfolio-home">
 
   <div class="professional-page">
 
@@ -22,109 +22,117 @@
       </a>
 
       <nav class="professional-nav-links">
-        <a href="index.html" class="active">Home</a>
+        <a href="index.html" class="active" aria-current="page">Home</a>
         <a href="pages/professional/about.html">About Me</a>
         <a href="pages/professional/skills.html">Skills</a>
         <a href="pages/professional/projects.html">Projects</a>
         <a href="pages/professional/experience.html">Experience</a>
         <a href="pages/fun/home.html">Fun Zone</a>
         <a href="pages/professional/contact.html">Contact</a>
-
-        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
-        
-          <!-- Moon Icon -->
-          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3
-                     7 7 0 0 0 21 12.79z">
-            </path>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme">
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/>
           </svg>
-        
-          <!-- Sun Icon -->
-          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-        
-            <path d="
-              M12 2v2
-              M12 20v2
-              M4.93 4.93l1.42 1.42
-              M17.65 17.65l1.42 1.42
-              M2 12h2
-              M20 12h2
-              M4.93 19.07l1.42-1.42
-              M17.65 6.35l1.42-1.42
-            "></path>
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M5 5l1.4 1.4M17.6 17.6 19 19M2 12h2M20 12h2M5 19l1.4-1.4M17.6 6.4 19 5"/>
           </svg>
-        
         </button>
       </nav>
     </header>
 
-    <main class="professional-hero">
-
-      <section class="hero-text">
-        <h1>Hello, I’m <span>Savina,</span></h1>
-
-        <p class="hero-description">
-          Computer Science student at Dalhousie University interested in building
-          software, web applications, AI projects, automation tools, and exploring new technologies.
-        </p>
-
-        <div class="hero-buttons">
-          <a href="pages/professional/projects.html" class="primary-btn">View Projects</a>
-          <a href="pages/professional/contact.html" class="secondary-btn">Contact Me</a>
-          <a href="pages/professional/resume-access.html" class="secondary-btn">🔒 Request Resume</a>
+    <main class="home-main">
+      <section class="home-hero">
+        <div class="home-intro">
+          <p class="greeting">Hello, I’m</p>
+          <h1>Savina <span>Palihakkara</span></h1>
+          <h2>Computer Science Student &amp; Aspiring Software Developer</h2>
+          <p>I’m a Computer Science student at Dalhousie University in Halifax. I enjoy building web applications and exploring how AI can help people with everyday tasks.</p>
+          <p>After my first co-op with Dalhousie’s Faculty of Computer Science, I stayed on with the team part-time. I’m now getting ready for my next co-op in January 2027.</p>
+          <p>My personal projects usually start with a question. Could I run an AI chatbot on my own laptop? Could I turn my skills page into a game? That’s how I got started on Course Desk and the alien shooter you can play here.</p>
+          <div class="home-actions">
+            <a class="primary-btn" href="pages/professional/projects.html">View Projects →</a>
+            <a class="secondary-btn" href="pages/professional/contact.html">Contact Me</a>
+            <a class="secondary-btn" href="pages/professional/resume-access.html">Request Resume</a>
+          </div>
+          <div class="home-socials">
+            <a href="https://github.com/savinadp">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/savinap">LinkedIn ↗</a>
+            <a href="mailto:savina@dal.ca">Email ↗</a>
+          </div>
         </div>
+        <figure class="portrait">
+          <img src="assets/images/savina.webp" alt="Savina Palihakkara" width="1280" height="960" fetchpriority="high">
+        </figure>
       </section>
 
-        <a href="pages/fun/home.html" class="fun-zone-card" aria-label="Enter the Fun Zone">
-          <span class="fun-zone-icon">👾</span>
-          <span class="fun-zone-title">Fun Zone</span>
-          <span class="fun-zone-text">Enter my interactive portfolio</span>
-          <span class="fun-zone-arrow">Enter →</span>
-        </a>
+      <section class="home-section">
+        <p class="eyebrow">Expertise</p>
+        <h2>What I Do</h2>
+        <div class="home-grid services">
+          <article>
+            <b aria-hidden="true">&lt;/&gt;</b>
+            <h3>Software Development</h3>
+            <p>I build tools in Python, Java and C, breaking larger problems into smaller pieces I can test independently.</p>
+          </article>
+          <article>
+            <b aria-hidden="true">{ }</b>
+            <h3>Web Development</h3>
+            <p>I connect responsive interfaces to Flask and Express applications backed by SQL databases.</p>
+          </article>
+          <article>
+            <b aria-hidden="true">AI</b>
+            <h3>AI &amp; Machine Learning</h3>
+            <p>I explore how models interpret text, from matching syllabus requirements to answering questions locally.</p>
+          </article>
+          <article>
+            <b aria-hidden="true">⚙</b>
+            <h3>Automation</h3>
+            <p>I use Power Automate to handle routine tasks, like replying to tutor scheduling requests in Microsoft Teams.</p>
+          </article>
+        </div>
+        <a class="more" href="pages/professional/skills.html">Explore All Skills →</a>
+      </section>
 
-      <div class="hero-side-column">
-        <section class="hero-card">
-          <h2>What I Do</h2>
+      <!-- <section class="home-section">
+        <p class="eyebrow">My work</p>
+        <h2>Featured Projects</h2>
+        <div class="home-grid projects">
+          <article>
+            <b>01</b>
+            <h3>Syllabus Compliance Checker</h3>
+            <p>Scans PDF syllabi, reads text from scanned pages and flags missing requirements for instructors to review.</p>
+            <div class="tags"><span>Python</span><span>Flask</span><span>OCR</span><span>NLP</span></div>
+          </article>
+          <article>
+            <b>02</b>
+            <h3>Course Desk</h3>
+            <p>A chatbot that runs language models locally through Ollama. I built it to explore how much of an AI assistant can run on a personal computer.</p>
+            <div class="tags"><span>Flask</span><span>Ollama</span><span>PostgreSQL</span></div>
+          </article>
+          <article>
+            <b>03</b>
+            <h3>Interactive Portfolio</h3>
+            <p>Two ways to explore my work. Browse the site or play an alien shooter that reveals my technical skills as you go.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+        </div>
+        <a class="more" href="pages/professional/projects.html">View All Projects →</a>
+      </section> -->
 
-          <div class="hero-card-item">
-            <strong>Programming & Development</strong>
-            <span>Java, Python, C/C++, HTML, CSS, and JavaScript</span>
-          </div>
-
-          <div class="hero-card-item">
-            <strong>Web Development</strong>
-            <span>Responsive websites and interactive web pages</span>
-          </div>
-
-          <div class="hero-card-item">
-            <strong>Automation & Digital Tools</strong>
-            <span>Power Automate, GitHub, and workflow support</span>
-          </div>
-
-          <div class="hero-card-item">
-            <strong>Data & Visualization</strong>
-            <span>SQL, Power BI, and basic data analysis</span>
-          </div>
-
-          <div class="hero-card-item">
-            <strong>Systems & APIs</strong>
-            <span>REST APIs, networking fundamentals, and client-server concepts</span>
-          </div>
-        </section>
-
-
-      </div>
-
+      <section class="home-fun">
+        <div>
+          <p class="eyebrow">Fun Zone</p>
+          <h2>Ready to play?</h2>
+          <p>Take aim at the aliens to discover my skills.</p>
+          <a class="primary-btn" href="pages/fun/home.html">Enter Fun Zone →</a>
+        </div>
+        <span aria-hidden="true">👾</span>
+      </section>
     </main>
-
     <footer class="professional-footer">
       <p>© 2026 Savina Palihakkara. All rights reserved.</p>
     </footer>
-
   </div>
-
 </body>
 </html>
