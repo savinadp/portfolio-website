@@ -1,0 +1,349 @@
+/* ========================================= */
+/* LIGHT MODE */
+/* ========================================= */
+
+:root {
+    --background: #f1f5f9;
+    --card-background: #ffffff;
+
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --accent-light: #eff6ff;
+
+    
+    --button-text: #ffffff;
+
+    --border: #cbd5e1;
+
+    --shadow:
+        0 4px 6px rgba(15, 23, 42, 0.05),
+        0 12px 24px rgba(15, 23, 42, 0.10);
+
+    color-scheme: light;
+}
+
+
+/* ========================================= */
+/* DARK MODE */
+/* ========================================= */
+
+[data-theme="dark"] {
+    --background: #0f172a;
+    --card-background: #1e293b;
+
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+
+    --accent: #60a5fa;
+    --accent-hover: #93c5fd;
+    --accent-light: #172e50;
+
+    --border: #334155;
+    --button-text: #0f172a;
+
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+    color-scheme: dark;
+}
+
+
+/* ========================================= */
+/* GENERAL */
+/* ========================================= */
+
+body,
+.professional-page {
+    background: var(--background);
+    color: var(--text-primary);
+}
+
+body,
+.professional-page,
+.professional-navbar,
+.professional-footer {
+    transition: background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+
+/* ========================================= */
+/* NAVIGATION */
+/* ========================================= */
+
+.professional-nav-links a {
+    color: var(--text-secondary);
+}
+
+.professional-nav-links a:hover,
+.professional-nav-links a.active {
+    color: var(--accent);
+}
+
+.professional-nav-links a::after {
+    background: var(--accent);
+}
+
+
+/* ========================================= */
+/* HEADINGS */
+/* ========================================= */
+
+.hero-text h1,
+.about-text h1,
+.page-heading h1,
+.experience-card h2,
+.resume-access-card h1,
+.hero-card-item strong,
+.contact-item strong,
+.about-info-item p {
+    color: var(--text-primary);
+}
+
+.hero-text h1 span,
+.small-title,
+.hero-card h2,
+.about-info-item h3,
+.skill-card h2,
+.project-card h2,
+.experience-card h3,
+.experience-date,
+.contact-card h2,
+.fun-zone-title,
+.fun-zone-arrow,
+.resume-small-title,
+.resume-form-group label {
+    color: var(--accent);
+}
+
+
+/* ========================================= */
+/* DESCRIPTIONS */
+/* ========================================= */
+
+.hero-description,
+.hero-card-item span,
+.about-text p,
+.about-info-item span,
+.page-heading p,
+.project-card p,
+.experience-card p,
+.contact-item span,
+.contact-item a,
+.form-note,
+.fun-zone-text,
+.resume-description,
+.resume-privacy-note {
+    color: var(--text-secondary);
+}
+
+
+/* ========================================= */
+/* CARDS */
+/* ========================================= */
+
+.hero-card,
+.about-info-card,
+.skill-card,
+.project-card,
+.experience-card,
+.contact-card,
+.fun-zone-card,
+.resume-access-card {
+    background: var(--card-background);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    color: var(--text-primary);
+
+    transition: background-color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+.hero-card:hover,
+.skill-card:hover,
+.project-card:hover,
+.experience-card:hover,
+.fun-zone-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow);
+    transform: translateY(-5px);
+}
+
+.hero-card-item,
+.about-info-item,
+.contact-item {
+    border-color: var(--border);
+}
+
+
+/* ========================================= */
+/* BUTTONS */
+/* ========================================= */
+
+.primary-btn,
+.contact-form button,
+.resume-request-btn {
+    background: var(--accent);
+    color: var(--button-text);
+}
+
+.primary-btn:hover,
+.contact-form button:hover,
+.resume-request-btn:hover {
+    background: var(--accent-hover);
+    box-shadow: var(--shadow);
+}
+
+.secondary-btn {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+}
+
+.secondary-btn:hover {
+    background: var(--accent-light);
+}
+
+
+/* ========================================= */
+/* SKILL AND PROJECT TAGS */
+/* ========================================= */
+
+.skill-tags span,
+.project-tags span,
+.resume-lock {
+    background: var(--accent-light);
+    color: var(--accent);
+    border: 1px solid var(--border);
+    box-shadow: none;
+}
+
+
+/* ========================================= */
+/* FORMS */
+/* ========================================= */
+
+.contact-form input,
+.contact-form textarea,
+.resume-form-group input,
+.resume-form-group textarea {
+    background: var(--background);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.resume-form-group input:focus,
+.resume-form-group textarea:focus {
+    background: var(--background);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder,
+.resume-form-group input::placeholder,
+.resume-form-group textarea::placeholder {
+    color: var(--text-secondary);
+}
+
+
+/* ========================================= */
+/* FOOTER */
+/* ========================================= */
+
+.professional-footer {
+    background: var(--card-background);
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+}
+
+.footer-links a {
+    color: var(--text-secondary);
+}
+
+.footer-links a:hover,
+.contact-item a:hover {
+    color: var(--accent);
+}
+
+
+/* ========================================= */
+/* THEME TOGGLE */
+/* ========================================= */
+
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--card-background);
+    color: var(--text-primary);
+
+    border: 1px solid var(--border);
+    border-radius: 50%;
+
+    cursor: pointer;
+    flex-shrink: 0;
+
+    transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+    background: var(--accent-light);
+    color: var(--accent);
+    border-color: var(--accent);
+    transform: rotate(15deg);
+}
+
+.theme-toggle svg {
+    width: 21px;
+    height: 21px;
+}
+
+.theme-toggle .sun-icon {
+    display: none;
+}
+
+[data-theme="dark"] .sun-icon {
+    display: block;
+}
+
+[data-theme="dark"] .moon-icon {
+    display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .professional-page,
+    .professional-page * {
+        transition: none !important;
+    }
+}
+
+/* Light mode card hover */
+
+:root:not([data-theme="dark"]) :is(.hero-card,
+    .skill-card,
+    .project-card,
+    .experience-card,
+    .about-info-card,
+    .contact-card,
+    .fun-zone-card,
+    .resume-access-card):hover {
+    border-color: #93c5fd;
+
+    box-shadow:
+        0 8px 16px rgba(15, 23, 42, 0.08),
+        0 20px 40px rgba(15, 23, 42, 0.14);
+
+    transform: translateY(-5px);
+}
