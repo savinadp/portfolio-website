@@ -1250,3 +1250,134 @@ body {
     flex-wrap: wrap;
   }
 }
+/* ========================================================= */
+/* HOME RIGHT COLUMN + FUN ZONE                              */
+/* ========================================================= */
+
+.hero-side-column {
+  width: 390px;
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+
+  gap: 14px;
+}
+
+.hero-side-column .hero-card {
+  width: 100%;
+}
+
+.fun-zone-card {
+  width: 170px;
+  aspect-ratio: 1 / 1;
+  padding: 18px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 24px;
+  color: #ffffff;
+
+  background: rgba(24, 22, 20, 0.92);
+  border: 1px solid rgba(201, 162, 110, 0.35);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+
+  transition: all 0.3s ease;
+}
+
+.fun-zone-card:hover {
+  transform: translateY(-5px);
+  border-color: #c9a26e;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
+}
+
+.fun-zone-icon {
+  font-size: 31px;
+  line-height: 1;
+
+  margin-bottom: 10px;
+}
+
+.fun-zone-title {
+  color: #ffffff;
+
+  font-size: 20px;
+  font-weight: 800;
+
+  margin-bottom: 6px;
+}
+
+.fun-zone-text {
+  color: #cfc5dc;
+
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.fun-zone-arrow {
+  margin-top: auto;
+  padding-top: 9px;
+
+  color: #6ff7ff;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+@media (min-width: 1000px) {
+  body.professional-home-page .hero-side-column {
+    height: 100%;
+    max-height: 100%;
+
+    justify-content: center;
+  }
+
+  body.professional-home-page .hero-side-column .hero-card {
+    width: 100%;
+  }
+
+  body.professional-home-page .fun-zone-card {
+    width: 150px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-side-column {
+    width: 100%;
+    align-items: center;
+  }
+
+  .hero-side-column .hero-card {
+    width: 100%;
+    max-width: 390px;
+  }
+
+  .fun-zone-card {
+    width: 190px;
+  }
+}
+
+.professional-hero > .fun-zone-card {
+  align-items: center;
+  text-align: center;
+  flex-shrink: 0;
+}
+.fun-zone-arrow { margin-top: 8px; }
+
+@media (min-width: 901px) {
+  body.professional-home-page .professional-hero {
+    gap: clamp(20px, 3vw, 55px);
+  }
+  .hero-side-column { width: min(29vw, 390px); }
+  body.professional-home-page .fun-zone-card {
+    width: clamp(190px, 20vw, 450px);
+  }
+  .fun-zone-icon { font-size: clamp(44px, 4vw, 65px); }
+  .fun-zone-title { font-size: clamp(24px, 2vw, 32px); }
+  .fun-zone-text { font-size: 16px; }
+  .fun-zone-arrow { font-size: 18px; }
+}

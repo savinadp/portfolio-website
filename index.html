@@ -4,53 +4,95 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Savina Portfolio</title>
+  <title>Savina Palihakkara | Portfolio</title>
 
-  <!-- CSS file link -->
-    <link rel="stylesheet" href="css/common.css">
-    <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/professional.css">
 </head>
-<body>
+<body class="professional-home-page">
 
-  <!-- Main landing page -->
-  <div class="landing-page">
+  <div class="professional-page">
 
-    <!-- Website name / logo area -->
-    <header class="landing-header">
-      <a href="index.html" class="logo-link">
-            <img src="./assets/images/logo.png" alt="Savina Portfolio Logo" class="site-logo">
+    <header class="professional-navbar">
+      <a href="index.html" class="professional-logo-link">
+        <img src="assets/images/logo.png" alt="Savina Portfolio Logo" class="professional-logo">
       </a>
+
+      <nav class="professional-nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="pages/professional/about.html">About Me</a>
+        <a href="pages/professional/skills.html">Skills</a>
+        <a href="pages/professional/projects.html">Projects</a>
+        <a href="pages/professional/experience.html">Experience</a>
+        <a href="pages/fun/home.html">Fun Zone</a>
+        <a href="pages/professional/contact.html">Contact</a>
+      </nav>
     </header>
 
-    <!-- Main content -->
-    <main class="landing-content">
-      <h1>Welcome to My Portfolio</h1>
-      <p>
-        Choose how you would like to explore my work, skills, and projects.
-      </p>
+    <main class="professional-hero">
 
-      <div class="choice-container">
+      <section class="hero-text">
+        <h1>Hello, I’m <span>Savina,</span></h1>
 
-        <!-- Professional Way -->
-        <a href="pages/professional/home.html" class="choice-card">
-          <h2>Professional Way</h2>
-          <p>View my portfolio in a clean and professional style.</p>
-          <button>Explore</button>
+        <p class="hero-description">
+          Computer Science student at Dalhousie University interested in building
+          software, web applications, AI projects, automation tools, and exploring new technologies.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="pages/professional/projects.html" class="primary-btn">View Projects</a>
+          <a href="pages/professional/contact.html" class="secondary-btn">Contact Me</a>
+          <a href="pages/professional/resume-access.html" class="secondary-btn">🔒 Request Resume</a>
+        </div>
+      </section>
+
+        <a href="pages/fun/home.html" class="fun-zone-card" aria-label="Enter the Fun Zone">
+          <span class="fun-zone-icon">👾</span>
+          <span class="fun-zone-title">Fun Zone</span>
+          <span class="fun-zone-text">Enter my interactive portfolio</span>
+          <span class="fun-zone-arrow">Enter →</span>
         </a>
 
-        <!-- Fun Way -->
-        <a href="pages/fun/home.html" class="choice-card fun-card">
-          <h2>Fun Way</h2>
-          <p>Explore my portfolio through a creative and interactive style.</p>
-          <button>Play</button>
-        </a>
+      <div class="hero-side-column">
+        <section class="hero-card">
+          <h2>What I Do</h2>
+
+          <div class="hero-card-item">
+            <strong>Programming & Development</strong>
+            <span>Java, Python, C/C++, HTML, CSS, and JavaScript</span>
+          </div>
+
+          <div class="hero-card-item">
+            <strong>Web Development</strong>
+            <span>Responsive websites and interactive web pages</span>
+          </div>
+
+          <div class="hero-card-item">
+            <strong>Automation & Digital Tools</strong>
+            <span>Power Automate, GitHub, and workflow support</span>
+          </div>
+
+          <div class="hero-card-item">
+            <strong>Data & Visualization</strong>
+            <span>SQL, Power BI, and basic data analysis</span>
+          </div>
+
+          <div class="hero-card-item">
+            <strong>Systems & APIs</strong>
+            <span>REST APIs, networking fundamentals, and client-server concepts</span>
+          </div>
+        </section>
+
 
       </div>
+
     </main>
+
+    <footer class="professional-footer">
+      <p>© 2026 Savina Palihakkara. All rights reserved.</p>
+    </footer>
 
   </div>
 
-  <!-- JavaScript file link -->
-  <script src="js/script.js"></script>
 </body>
-</html> 
+</html>
