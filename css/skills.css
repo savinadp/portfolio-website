@@ -1,0 +1,214 @@
+/* Load after themes.css. All rules are scoped to Skills. */
+.portfolio-skills .professional-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+.portfolio-skills .professional-nav-links {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.portfolio-skills .theme-toggle svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.toolkit {
+  flex: 1;
+  width: min(84%, 1360px);
+  margin: 0 auto;
+  padding: clamp(40px, 5vw, 80px) 0;
+  font: 400 1rem/1.65 "DM Sans", Arial, sans-serif;
+  color: var(--text-secondary);
+}
+.toolkit h1, .toolkit h2 {
+  font-family: Manrope, Arial, sans-serif;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+.toolkit h1 {
+  font-size: clamp(3rem, 5vw, 5rem);
+  font-weight: 800;
+  letter-spacing: -.05em;
+}
+.toolkit h1 span { color: var(--accent); }
+.toolkit header p { max-width: 64ch; margin-top: 16px; font-size: 1.1rem; }
+
+.skill-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin: 38px 0;
+}
+.skill-list article {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(22px, 2vw, 34px);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: var(--card-background);
+  box-shadow: var(--shadow);
+  transition: border-color .25s, background-color .25s;
+}
+.skill-list article:hover { border-color: var(--accent); }
+.skill-list svg {
+  width: 56px;
+  height: 56px;
+  padding: 13px;
+  box-sizing: border-box;
+  border-radius: 15px;
+  background: var(--accent-light);
+  color: var(--accent);
+  fill: none;
+  stroke: currentColor;
+}
+.skill-list article:hover svg { background: var(--accent); color: var(--button-text); }
+.skill-list h2 { font-size: 1.32rem; letter-spacing: -.025em; margin: 22px 0 12px; }
+.skill-list ul {
+  list-style: none;
+  margin-top: auto;
+  padding: 24px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.skill-list li:not(:has(button)), .skill-list li button {
+  padding: 6px 11px;
+  border-radius: 8px;
+  font-size: .84rem;
+  font-weight: 600;
+  background: var(--accent-light);
+  color: var(--accent);
+}
+.skill-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+.skill-links a { border-radius: 12px; padding: 12px 22px; }
+.portfolio-skills :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 1180px) {
+  .portfolio-skills .professional-nav-links { gap: 16px; }
+  .skill-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  .portfolio-skills .professional-navbar { position: static; }
+  .toolkit { width: 88%; }
+}
+@media (max-width: 700px) {
+  .skill-list { grid-template-columns: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skill-list article { transition: none; }
+}
+
+/* Interactive tags and native skill dialog */
+.toolkit button {
+  font-family: inherit;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.skill-list li button {
+  min-height: 36px;
+  transition: background-color .18s, color .18s;
+}
+/* Make the card clickable while keeping each tag independently selectable. */
+.skill-list article { position: relative; isolation: isolate; }
+.skill-list h2 button {
+  display: block;
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+.skill-list h2 button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 22px;
+  cursor: pointer;
+}
+.skill-list h2 button:focus-visible::after {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+.skill-list li button { position: relative; z-index: 1; }
+
+.skill-list li button:is(:hover,:focus-visible), #skill-detail .detail-next {
+  color: var(--button-text);
+  background: var(--accent);
+}
+body:has(#skill-detail[open]) { overflow: hidden; }
+#skill-detail {
+  width: min(440px, 92vw);
+  max-height: 88vh;
+  max-height: 88dvh;
+  padding: 0;
+  margin: auto;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--card-background);
+  color: var(--text-secondary);
+  box-shadow: 0 24px 80px #0004;
+  font: inherit;
+}
+#skill-detail::backdrop { background: rgb(5 13 31 / 60%); backdrop-filter: blur(4px); }
+.detail-panel { padding: clamp(20px, 5vw, 32px); position: relative; }
+#skill-detail button {
+  background: var(--accent-light);
+  color: var(--accent);
+  border-radius: 12px;
+  min-width: 44px;
+  min-height: 44px;
+  font-weight: 700;
+  font-size: 1rem;
+  padding-inline: 12px;
+}
+#skill-detail button:hover { border-color: currentColor; }
+#skill-detail .detail-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+}
+.detail-art {
+  display: grid;
+  place-items: center;
+  width: 92px;
+  height: 92px;
+  border-radius: 28px;
+  background: var(--accent-light);
+  font-size: 3.1rem;
+  margin-bottom: 22px;
+}
+.detail-category { color: var(--accent); font-size: .9rem; font-weight: 600; }
+#skill-name { margin: 6px 0 14px; font-size: clamp(1.5rem, 5vw, 2rem); overflow-wrap: anywhere; }
+.detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24px;
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+.detail-count { font-size: .88rem; font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: no-preference) {
+  #skill-detail[open] { animation: revealSkill .2s ease-out; }
+  .detail-art span { animation: skillPop .56s ease-out; }
+}
+@keyframes revealSkill {
+  from { opacity: 0; transform: translateY(12px); }
+}
+@keyframes skillPop {
+  0% { opacity: 0; transform: translateY(12px) scale(.55) rotate(-18deg); }
+  55% { opacity: 1; transform: translateY(-6px) scale(1.13) rotate(9deg); }
+  80% { transform: translateY(2px) rotate(-4deg); }
+  100% { transform: none; }
+}

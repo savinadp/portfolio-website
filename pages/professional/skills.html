@@ -4,21 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Skills | Savina</title>
+  <title>Skills | Savina Palihakkara</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@700;800&amp;display=swap">
   <link rel="stylesheet" href="../../css/common.css">
   <link rel="stylesheet" href="../../css/professional.css">
-
   <script src="../../javascript/theme.js"></script>
   <link rel="stylesheet" href="../../css/themes.css">
+  <link rel="stylesheet" href="../../css/skills.css">
+  <script defer src="../../javascript/skills.js"></script>
 </head>
-<body>
+<body class="portfolio-skills">
 
   <div class="professional-page">
 
-    <!-- Top Navigation Bar -->
     <header class="professional-navbar">
-
       <a href="../../index.html" class="professional-logo-link">
         <img src="../../assets/images/logo.png" alt="Savina Portfolio Logo" class="professional-logo">
       </a>
@@ -26,109 +28,145 @@
       <nav class="professional-nav-links">
         <a href="../../index.html">Home</a>
         <a href="about.html">About Me</a>
-        <a href="skills.html" class="active">Skills</a>
+        <a href="skills.html" class="active" aria-current="page">Skills</a>
         <a href="projects.html">Projects</a>
         <a href="experience.html">Experience</a>
+        <a href="../fun/home.html">Fun Zone</a>
         <a href="contact.html">Contact</a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme">
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/>
+          </svg>
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M5 5l1.4 1.4M17.6 17.6 19 19M2 12h2M20 12h2M5 19l1.4-1.4M17.6 6.4 19 5"/>
+          </svg>
+        </button>
       </nav>
-
     </header>
 
-    <!-- Skills Section -->
-    <main class="skills-section">
-
-      <div class="page-heading">
-        <p class="small-title">My Skills</p>
-        <h1>Technical & Professional Skills</h1>
-        <p>
-          A collection of programming languages, tools, systems knowledge,
-          and professional skills I use in academic, personal, and work projects.
-        </p>
-      </div>
-
-      <div class="skills-grid">
-
-        <section class="skill-card">
+    <main class="toolkit">
+      <header>
+        <h1>My <span>Skills</span></h1>
+        <p>Here’s how I’ve used what I’m learning at Dalhousie, from writing a scanner in Flex to running an AI chatbot on my laptop.</p>
+      </header>
+      <div class="skill-list">
+        <article>
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 7 2 12l5 5M17 7l5 5-5 5M14 4l-4 16"/>
+          </svg>
           <h2>Programming</h2>
-          <div class="skill-tags">
-            <span>Java</span>
-            <span>Python</span>
-            <span>C</span>
-            <span>C++</span>
-            <span>C#</span>
-            <span>JavaScript</span>
-            <span>SQL</span>
-            <span>R</span>
-          </div>
-        </section>
-
-        <section class="skill-card">
+          <p>In my Theory of Computer Science course, I used Flex to recognize tokens and flag errors in source code.</p>
+          <ul>
+            <li data-icon="🐍" data-note="I used Python for two very different conversations. One connects people through sockets, and the other connects a browser to a local AI model.">Python</li>
+            <li data-icon="☕" data-note="A chat message is a useful example of a Java class. Each message can have its own sender, text and timestamp.">Java</li>
+            <li data-icon="⚙️" data-note="A string in C ends with a zero byte. Forgetting to leave room for it can turn a simple copy into a tricky bug.">C</li>
+            <li data-icon="🧩" data-note="A vector can grow as new messages arrive. It keeps track of its size and manages the underlying storage.">C++</li>
+            <li data-icon="🎮" data-note="In Unity, a C# script can turn a key press into movement and handle what happens when two objects collide.">C#</li>
+            <li data-icon="🔎" data-note="I wrote rules in Flex to turn source text into tokens. For example, a scanner can split “score = 10” into a name, an operator and a number.">Flex</li>
+          </ul>
+        </article>
+        <article>
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 4h18v16H3zM3 9h18M6 6.5h1M10 6.5h1"/>
+          </svg>
           <h2>Web Development</h2>
-          <div class="skill-tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>jQuery</span>
-            <span>Responsive Design</span>
-          </div>
-        </section>
-
-        <section class="skill-card">
-          <h2>Tools & Software</h2>
-          <div class="skill-tags">
-            <span>Git</span>
-            <span>GitHub</span>
-            <span>Power BI</span>
-            <span>Power Automate</span>
-            <span>MATLAB</span>
-            <span>Android Studio</span>
-          </div>
-        </section>
-
-        <section class="skill-card">
-          <h2>Systems</h2>
-          <div class="skill-tags">
-            <span>REST APIs</span>
-            <span>Client-Server Architecture</span>
-            <span>Linux Basics</span>
-            <span>Networking Fundamentals</span>
-            <span>System Architecture</span>
-          </div>
-        </section>
-
-        <section class="skill-card">
-          <h2>Data & AI</h2>
-          <div class="skill-tags">
-            <span>Machine Learning</span>
-            <span>Data Analysis</span>
-            <span>Power BI</span>
-            <span>SQL</span>
-            <span>AI Tools</span>
-          </div>
-        </section>
-
-        <section class="skill-card">
+          <p>I built a responsive chat interface and connected it to a Python backend through REST APIs.</p>
+          <ul>
+            <li data-icon="🏗️" data-note="The headings, navigation links and lists on this page give it a structure you can browse even with styling turned off.">HTML</li>
+            <li data-icon="🎨" data-note="Switch between light and dark mode. CSS variables change the colours of all six cards together.">CSS</li>
+            <li data-icon="⚡" data-note="On this page, JavaScript reads the skill you picked and updates this window without reloading the page.">JavaScript</li>
+            <li data-icon="🖱️" data-note="With jQuery, a single click handler on a list can respond to buttons added later.">jQuery</li>
+            <li data-icon="🚀" data-note="I used FastAPI to connect the chatbot interface to the Python backend through REST endpoints.">FastAPI</li>
+            <li data-icon="🧪" data-note="A Flask route can accept a form submission, check the inputs and return a page with feedback.">Flask</li>
+            <li data-icon="🟢" data-note="Node.js runs JavaScript on the server. While one request waits for a file, the server can start handling another.">Node.js</li>
+            <li data-icon="🛣️" data-note="Express routes connect a URL and HTTP method to a function. A GET request can display a form and a POST request can process it.">Express</li>
+          </ul>
+        </article>
+        <article>
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/>
+          </svg>
+          <h2>Data &amp; AI</h2>
+          <p>I ran Llama 3.1 locally with Ollama and added session memory so the chatbot could follow a conversation.</p>
+          <ul>
+            <li data-icon="🦙" data-note="I used Ollama to run a quantized Llama 3.1 8B model on my computer. The model generates replies locally.">Ollama</li>
+            <li data-icon="🧠" data-note="In my coursework, I compared predictions on unseen data to see whether a model could generalize beyond its training examples.">Machine Learning</li>
+            <li data-icon="📊" data-note="When a model misses a prediction, I look at the size and direction of the error. A pattern can reveal where the model struggles.">Data Analysis</li>
+            <li data-icon="🗃️" data-note="A SQL join can connect messages to their authors without storing the author’s name in every message.">SQL</li>
+            <li data-icon="📈" data-note="A scatter plot in R can reveal a relationship between two variables that’s hard to spot in a table.">R</li>
+            <li data-icon="📉" data-note="A Power BI dashboard can connect a chart to a date filter so readers can explore a specific time period.">Power BI</li>
+            <li data-icon="🔢" data-note="With MATLAB, a series of measurements can become a graph that makes peaks and changes over time easier to see.">MATLAB</li>
+          </ul>
+        </article>
+        <article>
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 3h6v5H9zM2 16h6v5H2zM16 16h6v5h-6zM12 8v4M5 16v-4h14v4"/>
+          </svg>
+          <h2>Systems &amp; Networking</h2>
+          <p>I built a real-time messaging app with Python sockets and worked on keeping messages in sync across devices.</p>
+          <ul>
+            <li data-icon="📡" data-note="I used Python sockets to exchange messages between devices. Keeping incoming and outgoing messages in sync was a key part of the project.">Socket Programming</li>
+            <li data-icon="🔄" data-note="In my chatbot, the browser sends a message to the backend. The backend talks to the local model and sends its reply back.">Client-Server Architecture</li>
+            <li data-icon="🐧" data-note="When a program can’t find a file, I check the working directory, path and permissions from the terminal.">Linux Basics</li>
+            <li data-icon="🌐" data-note="Before a browser connects to a website, it usually needs to look up the domain’s IP address. That’s where DNS comes in.">Networking Fundamentals</li>
+            <li data-icon="🦈" data-note="In networking labs, I used Wireshark to inspect IPv6 traffic and follow packets between devices.">Wireshark</li>
+          </ul>
+        </article>
+        <article>
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 3h7v7H3zM14 14h7v7h-7zM10 6h8v5m-3-3 3 3 3-3M14 18H6v-5m-3 3 3-3 3 3"/>
+          </svg>
+          <h2>Tools &amp; Automation</h2>
+          <p>At Dalhousie, I used Power Automate to answer tutor scheduling questions in Microsoft Teams with Learning Centre hours and next steps.</p>
+          <ul>
+            <li data-icon="⚙️" data-note="I built a flow that replies to tutor scheduling questions with the Learning Centre’s hours and next steps.">Power Automate</li>
+            <li data-icon="💬" data-note="I tested the automated replies in a practice channel before using them in the tutor scheduling channel.">Microsoft Teams</li>
+            <li data-icon="📚" data-note="At Dalhousie, I organized instructor meeting materials into modules and added slides and recording links.">Brightspace</li>
+            <li data-icon="🌿" data-note="I use branches to work on changes independently and review them before merging them into the main version.">Git</li>
+            <li data-icon="🐙" data-note="I use GitHub to share code and document how to run projects locally, including my AI chatbot.">GitHub</li>
+            <li data-icon="📱" data-note="An Android emulator lets you check how a screen behaves on different phone sizes without needing several physical devices.">Android Studio</li>
+          </ul>
+        </article>
+        <article>
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 4h14v10H9l-5 4v-4H3zM8 8h4M20 9h1v10h-2v3l-5-3h-4"/>
+          </svg>
           <h2>Professional Skills</h2>
-          <div class="skill-tags">
-            <span>Communication</span>
-            <span>Teamwork</span>
-            <span>Problem Solving</span>
-            <span>Time Management</span>
-            <span>Leadership</span>
-          </div>
-        </section>
-
+          <p>I supported instructors with their course materials and worked with two classmates to design and build a Gen-Z slang translator.</p>
+          <ul>
+            <li data-icon="🗣️" data-note="When helping instructors with Brightspace, I focus on the next action they need to take and where to find it.">Communication</li>
+            <li data-icon="🤝" data-note="I worked with two classmates on a Gen-Z slang translator, contributing to the interface, implementation and translation accuracy.">Teamwork</li>
+            <li data-icon="🧩" data-note="When a messaging app falls out of sync, I break the problem into sending, receiving and displaying messages to isolate the cause.">Problem Solving</li>
+            <li data-icon="🗓️" data-note="I balanced part-time work with university coursework after my first co-op at Dalhousie.">Time Management</li>
+            <li data-icon="🧭" data-note="For me, leadership starts with making sure everyone knows who owns each task and how the pieces fit together.">Leadership</li>
+          </ul>
+        </article>
       </div>
-
+      <div class="skill-links">
+        <a class="primary-btn" href="projects.html">View Projects →</a>
+        <a class="secondary-btn" href="experience.html">View Experience</a>
+      </div>
+      <dialog id="skill-detail" aria-labelledby="skill-name" aria-describedby="skill-note">
+        <div class="detail-panel">
+          <button class="detail-close" aria-label="Close skill details" autofocus>×</button>
+          <div aria-live="polite" aria-atomic="true">
+            <div class="detail-art" aria-hidden="true"></div>
+            <p class="detail-category"></p>
+            <h2 id="skill-name"></h2>
+            <p id="skill-note"></p>
+          </div>
+          <div class="detail-actions">
+            <button class="detail-prev" aria-label="Previous skill">←</button>
+            <span class="detail-count"></span>
+            <button class="detail-next">Next skill →</button>
+          </div>
+        </div>
+      </dialog>
     </main>
-
     <footer class="professional-footer">
       <p>© 2026 Savina Palihakkara. All rights reserved.</p>
-      
     </footer>
-
   </div>
-
-  <script src="../../js/script.js"></script>
 </body>
 </html>
