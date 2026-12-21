@@ -284,13 +284,10 @@
 }
 
 .home-main .expertise-description {
-  max-width: 700px;
-
+  max-width: 100%;
   margin-top: 16px;
-
   font-size: 17px;
   line-height: 1.8;
-
   color: var(--text-secondary);
 }
 
@@ -384,10 +381,10 @@
 
 
 /* ========================================================= */
-/* 10. EXPERTISE CARD ICONS                                  */
+/* 10. SHARED CARD ICONS                                     */
 /* ========================================================= */
 
-.services b {
+.home-grid article>b {
   display: grid;
   place-items: center;
 
@@ -409,32 +406,35 @@
     transform 0.3s ease;
 }
 
-/* SVG icons */
+/* SVG Icons */
 
-.services b svg {
+.home-grid article>b svg {
   display: block;
 
   width: 30px;
   height: 30px;
-
-  fill: none;
-  stroke: currentColor;
 
   stroke-width: 1.8;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
-/* Dark mode icons */
+.home-grid article>b svg,
+.home-grid article>b svg * {
+  fill: none;
+  stroke: currentColor;
+}
 
-[data-theme="dark"] .services b {
-  background: rgba(96, 165, 250, 0.12);
+/* Dark Mode */
+
+[data-theme="dark"] .home-grid article>b {
+  background: #172e50;
   color: #60a5fa;
 }
 
-/* Icon hover */
+/* Icon Hover */
 
-.services article:hover b {
+.home-grid article:hover>b {
   background: var(--accent);
   color: var(--button-text);
 
@@ -443,10 +443,10 @@
 
 
 /* ========================================================= */
-/* 11. EXPERTISE CARD HOVER ANIMATION                         */
+/* 11. SHARED CARD HOVER ANIMATION                           */
 /* ========================================================= */
 
-.services article::before {
+.home-grid article::before {
   content: "";
 
   position: absolute;
@@ -465,7 +465,7 @@
   transition: transform 0.35s ease;
 }
 
-.services article:hover::before {
+.home-grid article:hover::before {
   transform: scaleX(1);
 }
 
@@ -476,7 +476,6 @@
 
 .projects article {
   padding: 28px;
-
   border-radius: 18px;
 }
 
@@ -521,9 +520,6 @@
   letter-spacing: 0;
 }
 
-.projects .tags {
-  padding-top: 20px;
-}
 
 
 /* ========================================================= */
