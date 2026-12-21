@@ -1,0 +1,112 @@
+/* Load after themes.css. All rules are scoped to About Me. */
+.portfolio-about .professional-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+.portfolio-about .professional-nav-links {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.portfolio-about .theme-toggle svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.bio {
+  flex: 1;
+  width: min(84%, 1220px);
+  margin: 0 auto;
+  font: 400 clamp(1rem, 1.1vw, 1.125rem)/1.75 "DM Sans", Arial, sans-serif;
+  color: var(--text-secondary);
+}
+.bio h1, .bio h2 {
+  font-family: Manrope, Arial, sans-serif;
+  color: var(--text-primary);
+  line-height: 1.15;
+  letter-spacing: -.045em;
+  font-weight: 800;
+}
+.bio h1 { font-size: clamp(3rem, 5vw, 5rem); margin-bottom: 24px; }
+.bio h1 span, .bio-work > div > a { color: var(--accent); }
+.bio h2 { font-size: clamp(1.9rem, 3vw, 2.6rem); }
+.bio p + p { margin-top: 1em; }
+.bio .bio-lead {
+  font-size: clamp(1.2rem, 1.6vw, 1.45rem);
+  color: var(--text-primary);
+  line-height: 1.5;
+  font-weight: 500;
+}
+.bio-intro, .bio-work {
+  display: grid;
+  gap: clamp(36px, 7vw, 110px);
+  padding: clamp(52px, 6vw, 96px) 0;
+}
+.bio-intro { grid-template-columns: 1.4fr 1fr; align-items: center; }
+.bio-photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 28px;
+  border: 1px solid var(--border);
+  box-shadow: 14px 14px 0 var(--accent-light), var(--shadow);
+}
+.bio-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+.bio-actions a { font-size: .96rem; border-radius: 12px; padding: 12px 22px; }
+.bio-work { grid-template-columns: 1fr 1.8fr; border-top: 1px solid var(--border); }
+.bio-work > div > a { display: inline-block; margin-top: 22px; font-weight: 700; }
+.bio-work > div > a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.bio a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+
+@media (max-width: 1180px) {
+  .portfolio-about .professional-nav-links { gap: 16px; }
+}
+@media (max-width: 900px) {
+  .portfolio-about .professional-navbar { position: static; }
+  .bio { width: min(88%, 660px); }
+  .bio-intro, .bio-work { grid-template-columns: 1fr; gap: 26px; }
+  .bio-photo { width: min(96%, 420px); aspect-ratio: 4 / 3; justify-self: center; }
+}
+
+/* Current interests */
+.bio-focus {
+  padding: clamp(52px, 6vw, 96px) 0;
+  border-top: 1px solid var(--border);
+}
+.bio h2::after {
+  content: "";
+  display: block;
+  width: 55px;
+  height: 4px;
+  margin-top: 16px;
+  border-radius: 4px;
+  background: var(--accent);
+}
+.bio-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 20px;
+  margin-top: 36px;
+}
+.bio-cards article {
+  padding: 25px;
+  background: var(--card-background);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+.bio-cards h3 {
+  font: 700 1.2rem/1.35 Manrope, Arial, sans-serif;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+  letter-spacing: -.025em;
+}
+.bio-cards p { font-size: 1rem; line-height: 1.65; }
+@media (min-width: 901px) and (max-width: 1240px) {
+  .bio-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
